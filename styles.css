@@ -1,0 +1,110 @@
+body {
+  font-family: Arial, sans-serif;
+  direction: rtl;
+  background: #fff8f0;
+  color: #3e2723;
+  margin: 0;
+  padding: 20px;
+}
+.title {
+  text-align: center;
+  color: #8b4513;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+button {
+  background: #8b4513;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+button.secondary {
+  background: #fff8f0;
+  color: #8b4513;
+  border: 1px solid #8b4513;
+}
+button:hover {
+  background-color: #f4ece9; /* لون بني أغمق */
+  color: #070606;
+}
+button.secondary:hover {
+  background-color: #8b4513;
+  color: #fff;
+}
+#downloadCSV {
+  background: #fff8f0;
+  color: #8b4513;
+  border: 1px solid #8b4513;
+  border-radius: 5px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+#downloadCSV:hover {
+  background-color: #8b4513; /* لون بني أغمق */
+  color: #fff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 6px;
+  text-align: center;
+}
+.summary {
+  margin-top: 15px;
+  text-align: left;
+  font-weight: bold;
+  color: #6d4c41;
+}
+input[type="number"],
+input[type="text"],
+input[type="date"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 4px;
+}
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+/* تعديل شكل select داخل الجدول */
+table select.unit {
+  padding: 2px 6px;
+  margin-left: 4px; /* مسافة بين الحقل والاختيار */
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff8f0;
+  color: #3e2723;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Hover على الـ select */
+table select.unit:hover {
+  border-color: #8b4513;
+  background: #fff0e0;
+}
+
+/* Hover على input */
+table input[type="number"]:hover,
+table input[type="text"]:hover,
+table input[type="date"]:hover {
+  border-color: #8b4513;
+  background: #fff0e0;
+}

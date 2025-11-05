@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HATAB SALES</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  </head>
+  <body>
+    <h1 class="title">HATAB SALES</h1>
+
+    <div class="toolbar">
+      <label>التاريخ: <input type="date" id="invoiceDate" /></label>
+      <label
+        >اسم العميل: <input type="text" id="ownerName" placeholder="أدخل الاسم"
+      /></label>
+
+      <button id="addRow">إضافة صنف</button>
+      <button id="clearAll" class="secondary">إفراغ الكل</button>
+      <button id="savePDF">💾 حفظ PDF</button>
+      <button id="downloadCSV">⬇ CSV</button>
+      <button id="editInvoice">تعديل الفاتورة</button>
+    </div>
+
+    <table id="invoiceTable">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>التاريخ</th>
+          <th>اسم الصنف</th>
+          <th>الكمية</th>
+          <th>الوحدة</th>
+          <th>سعر الوحدة</th>
+          <th>الخصم</th>
+          <th>الإجمالي</th>
+          <th>حذف</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="summary">الإجمالي الكلي: <span id="total">0.00</span></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
